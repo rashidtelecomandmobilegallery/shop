@@ -1,9 +1,6 @@
 # shop
-Rashid Telecom website is hosted here.
 
 [![logo.jpg](https://i.postimg.cc/MGTh7RkB/logo.jpg)](https://postimg.cc/18kCP83R)
-
-[![6294301038336480632-121.jpg](https://i.postimg.cc/3R612fwV/6294301038336480632-121.jpg)](https://postimg.cc/1nGDQHwr)
 
 <div align="center">
   <img src="https://lh3.googleusercontent.com/d/1kvKG5KYt-uQ0CpzaLEYMTHMfgQmP1GMG" alt="রশিদ টেলিকম এন্ড মোবাইল গ্যালারি লোগো" width="120" />
